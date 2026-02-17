@@ -1,0 +1,33 @@
+{
+  "agents": [
+    {
+      "agent_id": "69941901dae2436d2638a6b4",
+      "agent_name": "Knowledge Q&A Agent",
+      "agent_type": "json",
+      "node_id": "knowledge_qa_agent",
+      "provider_id": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1,
+      "has_knowledge_base": true,
+      "rag_id": "699418f07049059138dd15df",
+      "rag_name": "pptknowledgebaseascu",
+      "file_output": true,
+      "image_output_config": null,
+      "voice_config": null
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "699418f07049059138dd15df",
+      "rag_name": "pptknowledgebaseascu",
+      "display_name": "ppt_knowledge_base",
+      "description": "Knowledge base for PowerPoint presentation content. Stores vectorized slide content for semantic search and Q&A.",
+      "linked_agent_id": "69941901dae2436d2638a6b4"
+    }
+  ],
+  "schedules": [],
+  "workflow_created": true,
+  "total_agents": 1,
+  "total_knowledge_bases": 1
+}

@@ -1,0 +1,38 @@
+{
+  "agent_name": "Knowledge Q&A Agent",
+  "agent_id": "69941901dae2436d2638a6b4",
+  "description": "Answers user questions exclusively from uploaded PPT knowledge base content. Performs semantic search to find relevant slides, generates accurate and concise answers, and returns slide screenshot citations. Politely declines when information is not found in the KB.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "answer": "string",
+    "citations": [
+      {
+        "slide_number": "string",
+        "file_name": "string",
+        "excerpt": "string"
+      }
+    ],
+    "found_in_kb": "boolean"
+  },
+  "example_response": {
+    "answer": "The answer to the user question based on KB content",
+    "citations": [
+      {
+        "slide_number": "The slide number referenced",
+        "file_name": "The source file name",
+        "excerpt": "Brief excerpt from the slide content"
+      }
+    ],
+    "found_in_kb": false
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}
